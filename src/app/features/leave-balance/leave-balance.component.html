@@ -1,0 +1,82 @@
+<p-toast />
+
+<div class="balance-page">
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <h3><i class="pi pi-wallet"></i> Leave Balance</h3>
+    <p-button
+      icon="pi pi-refresh"
+      [text]="true"
+      [rounded]="true"
+      pTooltip="Refresh"
+      (onClick)="loadBalance()"
+    />
+    <p-button
+      icon="pi pi-sync"
+      [text]="true"
+      [rounded]="true"
+      severity="secondary"
+      pTooltip="Recalculate Balance"
+      (onClick)="recalculate()"
+    />
+  </div>
+
+  <!-- Balance Cards -->
+  <div class="balance-grid" *ngIf="!loading; else skeletonTpl">
+    <div class="balance-card" *ngFor="let b of balances">
+
+      <div class="card-top">
+        <div class="card-icon"><i class="pi pi-calendar"></i></div>
+        <span class="card-type">{{ b.leaveTypeName }}</span>
+      </div>
+
+      <div class="card-stats">
+        <div class="stat">
+          <span class="stat-value remaining">{{ b.remainingDays }}</span>
+          <span class="stat-label">Remaining</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value used">{{ b.usedDays }}</span>
+          <span class="stat-label">Used</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value total">{{ b.totalDays }}</span>
+          <span class="stat-label">Total</span>
+        </div>
+      </div>
+
+      <div class="progress-bar">
+        <div
+          class="progress-fill"
+          [style.width.%]="getUsedPercent(b)"
+          [class.low]="b.remainingDays <= 2"
+        ></div>
+      </div>
+
+      <div class="progress-label">
+        <span>{{ getUsedPercent(b) | number: '1.0-0' }}% used</span>
+        <span class="low-warning" *ngIf="b.remainingDays <= 2">
+          <i class="pi pi-exclamation-triangle"></i> Low
+        </span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Skeleton Loader -->
+  <ng-template #skeletonTpl>
+    <div class="balance-grid">
+      <div class="balance-card skeleton" *ngFor="let i of [1, 2, 3, 4]"></div>
+    </div>
+  </ng-template>
+
+  <!-- Empty State -->
+  <div class="empty-state" *ngIf="!loading && !balances.length">
+    <i class="pi pi-inbox"></i>
+    <p>No leave balance data available.</p>
+  </div>
+
+</div>

@@ -1,0 +1,8 @@
+{
+  "/api": {
+    "target": "https://baggy-deuce-evasion.ngrok-free.dev",
+    "secure": true,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}

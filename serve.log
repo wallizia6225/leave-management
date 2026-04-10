@@ -1,0 +1,846 @@
+[33m>[39m Building...
+[32m√[39m Building...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                  [2m | [22m [1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                 [2m | [22m[36m465.25 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                   [2m | [22m [36m14.09 kB[39m[2m | [22m
+[32mchunk-CZJLB7T5.js[39m  [2m | [22m[2m-[22m                      [2m | [22m  [36m1.08 kB[39m[2m | [22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m              [2m | [22m [36m95 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m          [2m | [22m[1m480.52 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                  [2m | [22m [1mRaw size[22m
+[32mchunk-QYY5SKIG.js[39m  [2m | [22m[2mapprovals-component[22m    [2m | [22m [36m22.47 kB[39m[2m | [22m
+[32mchunk-FXGMK4TI.js[39m  [2m | [22m[2mleave-types-component[22m  [2m | [22m [36m22.12 kB[39m[2m | [22m
+[32mchunk-AZCRS6DU.js[39m  [2m | [22m[2mdashboard-component[22m    [2m | [22m [36m21.91 kB[39m[2m | [22m
+[32mchunk-3MTYKP7I.js[39m  [2m | [22m[2mapply-leave-component[22m  [2m | [22m [36m21.70 kB[39m[2m | [22m
+[32mchunk-UDVBNCZE.js[39m  [2m | [22m[2mleave-balance-component[22m[2m | [22m [36m18.26 kB[39m[2m | [22m
+[32mchunk-AE2FAVSP.js[39m  [2m | [22m[2m-[22m                      [2m | [22m  [36m2.75 kB[39m[2m | [22m
+[32mchunk-3DLGYTZR.js[39m  [2m | [22m[2m-[22m                      [2m | [22m  [36m1.47 kB[39m[2m | [22m
+
+Application bundle generation complete. [3.967 seconds] - 2026-04-09T19:00:30.457Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m4200[22m/[39m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                   [2m | [22m[36m14.09 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mchunk-F4TEBWKI.js[39m  [2m | [22m[2mapprovals-component[22m    [2m | [22m[36m22.47 kB[39m[2m | [22m
+[32mchunk-PLJUBN5K.js[39m  [2m | [22m[2mleave-types-component[22m  [2m | [22m[36m22.12 kB[39m[2m | [22m
+[32mchunk-MJCU7VF6.js[39m  [2m | [22m[2mdashboard-component[22m    [2m | [22m[36m21.91 kB[39m[2m | [22m
+[32mchunk-ELPQL6CP.js[39m  [2m | [22m[2mapply-leave-component[22m  [2m | [22m[36m21.70 kB[39m[2m | [22m
+[32mchunk-Z6IM6GOH.js[39m  [2m | [22m[2mleave-balance-component[22m[2m | [22m[36m18.26 kB[39m[2m | [22m
+[32mchunk-DN3YGRFM.js[39m  [2m | [22m[2m-[22m                      [2m | [22m [36m2.75 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.713 seconds] - 2026-04-09T20:07:32.068Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m13.34 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.610 seconds] - 2026-04-09T20:44:27.792Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m               [2m | [22m[36m13.34 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mchunk-MAPTOPVB.js[39m  [2m | [22m[2mdashboard-component[22m[2m | [22m[36m22.61 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.560 seconds] - 2026-04-09T20:45:05.319Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                 [2m | [22m[36m13.34 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                [2m | [22m[1mRaw size[22m
+[32mchunk-FECY77P4.js[39m  [2m | [22m[2mapply-leave-component[22m[2m | [22m[36m22.46 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.728 seconds] - 2026-04-09T20:45:46.267Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m               [2m | [22m[36m13.34 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m              [2m | [22m[1mRaw size[22m
+[32mchunk-PCT3CKV4.js[39m  [2m | [22m[2mapprovals-component[22m[2m | [22m[36m23.69 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.809 seconds] - 2026-04-09T20:46:23.501Z
+
+Page reload sent to client(s).
+[2m1:46:28 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ new dependencies optimized: [33mprimeng/tooltip[32m[39m
+[2m1:46:28 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                 [2m | [22m[36m13.34 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                [2m | [22m[1mRaw size[22m
+[32mchunk-J56M3FEZ.js[39m  [2m | [22m[2mleave-types-component[22m[2m | [22m[36m22.64 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.624 seconds] - 2026-04-09T20:47:03.771Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                   [2m | [22m[36m13.34 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mchunk-KV2XVFA4.js[39m  [2m | [22m[2mleave-balance-component[22m[2m | [22m[36m18.55 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.675 seconds] - 2026-04-09T20:47:36.909Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.405 seconds] - 2026-04-09T21:13:57.079Z
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2305: Module '"../models/leave.models"' has no exported member 'ApprovalAction'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/core/services/api.service.ts:5:48:
+[37m      5 │ ...LeaveType, LeaveBalance, [32mApprovalAction[37m } from '../models/leave....
+        ╵                             [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2305: Module '"../../core/models/leave.models"' has no exported member 'ApprovalAction'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:17:23:
+[37m      17 │ import { LeaveRequest, [32mApprovalAction[37m } from '../../core/models/le...
+         ╵                        [32m~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.457 seconds] - 2026-04-09T21:14:17.724Z
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/apply-leave/apply-leave.component.ts:69:15:
+[37m      69 │       this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).su...
+         ╵                [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type '{ leaveTypeId: any; startDate: any; endDate: any; reason: any; }' is not assignable to parameter of type 'SubmitLeavePayload'.
+  Property 'employeeId' is missing in type '{ leaveTypeId: any; startDate: any; endDate: any; reason: any; }' but required in type 'SubmitLeavePayload'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/apply-leave/apply-leave.component.ts:138:32:
+[37m      138 │     this.api.submitLeaveRequest([32mpayload[37m).subscribe({
+          ╵                                 [32m~~~~~~~[0m
+
+  'employeeId' is declared here.
+
+    src/app/core/models/leave.models.ts:47:2:
+[37m      47 │   [32memployeeId[37m: number;
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2305: Module '"../../core/models/leave.models"' has no exported member 'ApprovalAction'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:17:23:
+[37m      17 │ import { LeaveRequest, [32mApprovalAction[37m } from '../../core/models/le...
+         ╵                        [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'getPendingRequests' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:55:13:
+[37m      55 │     this.api.[32mgetPendingRequests[37m().pipe(catchError(() => of([]))).s...
+         ╵              [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'data' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:55:75:
+[37m      55 │ ...ndingRequests().pipe(catchError(() => of([]))).subscribe([32mdata[37m => {
+         ╵                                                             [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'processApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:62:13:
+[37m      62 │     this.api.[32mprocessApproval[37m({ requestId: req.id, action: 'Approve...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:67:13:
+[37m      67 │       error: [32merr[37m => this.msg.add({ severity: 'error', summary: 'Er...
+         ╵              [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'processApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:89:15:
+[37m      89 │       this.api.[32mprocessApproval[37m({
+         ╵                [32m~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:99:15:
+[37m      99 │         error: [32merr[37m => this.msg.add({ severity: 'error', summary: '...
+         ╵                [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'bulkApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:106:13:
+[37m      106 │     this.api.[32mbulkApproval[37m(actions).subscribe({
+          ╵              [32m~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:117:13:
+[37m      117 │       error: [32merr[37m => this.msg.add({ severity: 'error', summary: 'E...
+          ╵              [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.component.ts:85:13:
+[37m      85 │     this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).subs...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/leave-balance/leave-balance.component.ts:49:13:
+[37m      49 │     this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).subs...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.373 seconds] - 2026-04-09T21:14:23.466Z
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/apply-leave/apply-leave.component.ts:69:15:
+[37m      69 │       this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).su...
+         ╵                [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type '{ leaveTypeId: any; startDate: any; endDate: any; reason: any; }' is not assignable to parameter of type 'SubmitLeavePayload'.
+  Property 'employeeId' is missing in type '{ leaveTypeId: any; startDate: any; endDate: any; reason: any; }' but required in type 'SubmitLeavePayload'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/apply-leave/apply-leave.component.ts:138:32:
+[37m      138 │     this.api.submitLeaveRequest([32mpayload[37m).subscribe({
+          ╵                                 [32m~~~~~~~[0m
+
+  'employeeId' is declared here.
+
+    src/app/core/models/leave.models.ts:47:2:
+[37m      47 │   [32memployeeId[37m: number;
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2305: Module '"../../core/models/leave.models"' has no exported member 'ApprovalAction'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:17:23:
+[37m      17 │ import { LeaveRequest, [32mApprovalAction[37m } from '../../core/models/le...
+         ╵                        [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'getPendingRequests' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:55:13:
+[37m      55 │     this.api.[32mgetPendingRequests[37m().pipe(catchError(() => of([]))).s...
+         ╵              [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'data' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:55:75:
+[37m      55 │ ...ndingRequests().pipe(catchError(() => of([]))).subscribe([32mdata[37m => {
+         ╵                                                             [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'processApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:62:13:
+[37m      62 │     this.api.[32mprocessApproval[37m({ requestId: req.id, action: 'Approve...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:67:13:
+[37m      67 │       error: [32merr[37m => this.msg.add({ severity: 'error', summary: 'Er...
+         ╵              [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'processApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:89:15:
+[37m      89 │       this.api.[32mprocessApproval[37m({
+         ╵                [32m~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:99:15:
+[37m      99 │         error: [32merr[37m => this.msg.add({ severity: 'error', summary: '...
+         ╵                [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'bulkApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:106:13:
+[37m      106 │     this.api.[32mbulkApproval[37m(actions).subscribe({
+          ╵              [32m~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:117:13:
+[37m      117 │       error: [32merr[37m => this.msg.add({ severity: 'error', summary: 'E...
+          ╵              [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/dashboard/dashboard.component.ts:85:13:
+[37m      85 │     this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).subs...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/leave-balance/leave-balance.component.ts:49:13:
+[37m      49 │     this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).subs...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.446 seconds] - 2026-04-09T21:14:46.379Z
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/apply-leave/apply-leave.component.ts:69:15:
+[37m      69 │       this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).su...
+         ╵                [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type '{ leaveTypeId: any; startDate: any; endDate: any; reason: any; }' is not assignable to parameter of type 'SubmitLeavePayload'.
+  Property 'employeeId' is missing in type '{ leaveTypeId: any; startDate: any; endDate: any; reason: any; }' but required in type 'SubmitLeavePayload'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/apply-leave/apply-leave.component.ts:138:32:
+[37m      138 │     this.api.submitLeaveRequest([32mpayload[37m).subscribe({
+          ╵                                 [32m~~~~~~~[0m
+
+  'employeeId' is declared here.
+
+    src/app/core/models/leave.models.ts:47:2:
+[37m      47 │   [32memployeeId[37m: number;
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2305: Module '"../../core/models/leave.models"' has no exported member 'ApprovalAction'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:17:23:
+[37m      17 │ import { LeaveRequest, [32mApprovalAction[37m } from '../../core/models/le...
+         ╵                        [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'getPendingRequests' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:55:13:
+[37m      55 │     this.api.[32mgetPendingRequests[37m().pipe(catchError(() => of([]))).s...
+         ╵              [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'data' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:55:75:
+[37m      55 │ ...ndingRequests().pipe(catchError(() => of([]))).subscribe([32mdata[37m => {
+         ╵                                                             [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'processApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:62:13:
+[37m      62 │     this.api.[32mprocessApproval[37m({ requestId: req.id, action: 'Approve...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:67:13:
+[37m      67 │       error: [32merr[37m => this.msg.add({ severity: 'error', summary: 'Er...
+         ╵              [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'processApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:89:15:
+[37m      89 │       this.api.[32mprocessApproval[37m({
+         ╵                [32m~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:99:15:
+[37m      99 │         error: [32merr[37m => this.msg.add({ severity: 'error', summary: '...
+         ╵                [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'bulkApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:106:13:
+[37m      106 │     this.api.[32mbulkApproval[37m(actions).subscribe({
+          ╵              [32m~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:117:13:
+[37m      117 │       error: [32merr[37m => this.msg.add({ severity: 'error', summary: 'E...
+          ╵              [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/leave-balance/leave-balance.component.ts:49:13:
+[37m      49 │     this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).subs...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.434 seconds] - 2026-04-09T21:15:04.951Z
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/apply-leave/apply-leave.component.ts:69:15:
+[37m      69 │       this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).su...
+         ╵                [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type '{ leaveTypeId: any; startDate: any; endDate: any; reason: any; }' is not assignable to parameter of type 'SubmitLeavePayload'.
+  Property 'employeeId' is missing in type '{ leaveTypeId: any; startDate: any; endDate: any; reason: any; }' but required in type 'SubmitLeavePayload'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/apply-leave/apply-leave.component.ts:138:32:
+[37m      138 │     this.api.submitLeaveRequest([32mpayload[37m).subscribe({
+          ╵                                 [32m~~~~~~~[0m
+
+  'employeeId' is declared here.
+
+    src/app/core/models/leave.models.ts:47:2:
+[37m      47 │   [32memployeeId[37m: number;
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2305: Module '"../../core/models/leave.models"' has no exported member 'ApprovalAction'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:17:23:
+[37m      17 │ import { LeaveRequest, [32mApprovalAction[37m } from '../../core/models/le...
+         ╵                        [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'getPendingRequests' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:55:13:
+[37m      55 │     this.api.[32mgetPendingRequests[37m().pipe(catchError(() => of([]))).s...
+         ╵              [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'data' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:55:75:
+[37m      55 │ ...ndingRequests().pipe(catchError(() => of([]))).subscribe([32mdata[37m => {
+         ╵                                                             [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'processApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:62:13:
+[37m      62 │     this.api.[32mprocessApproval[37m({ requestId: req.id, action: 'Approve...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:67:13:
+[37m      67 │       error: [32merr[37m => this.msg.add({ severity: 'error', summary: 'Er...
+         ╵              [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'processApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:89:15:
+[37m      89 │       this.api.[32mprocessApproval[37m({
+         ╵                [32m~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:99:15:
+[37m      99 │         error: [32merr[37m => this.msg.add({ severity: 'error', summary: '...
+         ╵                [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'bulkApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:106:13:
+[37m      106 │     this.api.[32mbulkApproval[37m(actions).subscribe({
+          ╵              [32m~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:117:13:
+[37m      117 │       error: [32merr[37m => this.msg.add({ severity: 'error', summary: 'E...
+          ╵              [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/leave-balance/leave-balance.component.ts:49:13:
+[37m      49 │     this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).subs...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.632 seconds] - 2026-04-09T21:15:31.481Z
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2305: Module '"../../core/models/leave.models"' has no exported member 'ApprovalAction'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:17:23:
+[37m      17 │ import { LeaveRequest, [32mApprovalAction[37m } from '../../core/models/le...
+         ╵                        [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'getPendingRequests' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:55:13:
+[37m      55 │     this.api.[32mgetPendingRequests[37m().pipe(catchError(() => of([]))).s...
+         ╵              [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'data' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:55:75:
+[37m      55 │ ...ndingRequests().pipe(catchError(() => of([]))).subscribe([32mdata[37m => {
+         ╵                                                             [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'processApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:62:13:
+[37m      62 │     this.api.[32mprocessApproval[37m({ requestId: req.id, action: 'Approve...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:67:13:
+[37m      67 │       error: [32merr[37m => this.msg.add({ severity: 'error', summary: 'Er...
+         ╵              [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'processApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:89:15:
+[37m      89 │       this.api.[32mprocessApproval[37m({
+         ╵                [32m~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:99:15:
+[37m      99 │         error: [32merr[37m => this.msg.add({ severity: 'error', summary: '...
+         ╵                [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'bulkApproval' does not exist on type 'ApiService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:106:13:
+[37m      106 │     this.api.[32mbulkApproval[37m(actions).subscribe({
+          ╵              [32m~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'err' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.ts:117:13:
+[37m      117 │       error: [32merr[37m => this.msg.add({ severity: 'error', summary: 'E...
+          ╵              [32m~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/leave-balance/leave-balance.component.ts:49:13:
+[37m      49 │     this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).subs...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.759 seconds] - 2026-04-09T21:15:48.452Z
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type 'string' is not assignable to parameter of type 'boolean'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/approvals/approvals.component.html:15:30:
+[37m      15 │         (onClick)="bulkAction([32m'Approve'[37m)"
+         ╵                               [32m~~~~~~~~~[0m
+
+  Error occurs in the template of component ApprovalsComponent.
+
+    src/app/features/approvals/approvals.component.ts:34:15:
+[37m      34 │   templateUrl: [32m'./approvals.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/leave-balance/leave-balance.component.ts:49:13:
+[37m      49 │     this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).subs...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.392 seconds] - 2026-04-09T21:16:10.742Z
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/leave-balance/leave-balance.component.ts:49:13:
+[37m      49 │     this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).subs...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.477 seconds] - 2026-04-09T21:16:29.994Z
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/leave-balance/leave-balance.component.ts:49:13:
+[37m      49 │     this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).subs...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.387 seconds] - 2026-04-09T21:16:49.100Z
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/leave-balance/leave-balance.component.ts:49:13:
+[37m      49 │     this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).subs...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.511 seconds] - 2026-04-09T21:16:55.760Z
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 1 arguments, but got 0.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/leave-balance/leave-balance.component.ts:49:13:
+[37m      49 │     this.api.[32mgetLeaveBalance[37m().pipe(catchError(() => of([]))).subs...
+         ╵              [32m~~~~~~~~~~~~~~~[0m
+
+  An argument for 'employeeId' was not provided.
+
+    src/app/core/services/api.service.ts:122:18:
+[37m      122 │   getLeaveBalance([32memployeeId: number[37m): Observable<LeaveBalance[]> {
+          ╵                   [32m~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                  [2m | [22m [1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                 [2m | [22m[36m465.25 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                   [2m | [22m [36m13.34 kB[39m[2m | [22m
+[32mchunk-CZJLB7T5.js[39m  [2m | [22m[2m-[22m                      [2m | [22m  [36m1.08 kB[39m[2m | [22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m              [2m | [22m [36m95 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m          [2m | [22m[1m479.77 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                  [2m | [22m [1mRaw size[22m
+[32mchunk-M77CHGKZ.js[39m  [2m | [22m[2mleave-types-component[22m  [2m | [22m [36m25.46 kB[39m[2m | [22m
+[32mchunk-OTIMSI6V.js[39m  [2m | [22m[2mapprovals-component[22m    [2m | [22m [36m23.86 kB[39m[2m | [22m
+[32mchunk-HUNXWBPB.js[39m  [2m | [22m[2mdashboard-component[22m    [2m | [22m [36m23.40 kB[39m[2m | [22m
+[32mchunk-G6G3LW3O.js[39m  [2m | [22m[2mapply-leave-component[22m  [2m | [22m [36m22.41 kB[39m[2m | [22m
+[32mchunk-3DQLCNXM.js[39m  [2m | [22m[2mleave-balance-component[22m[2m | [22m [36m18.86 kB[39m[2m | [22m
+[32mchunk-R5J4NDT4.js[39m  [2m | [22m[2m-[22m                      [2m | [22m  [36m6.00 kB[39m[2m | [22m
+[32mchunk-F5PMVMVO.js[39m  [2m | [22m[2m-[22m                      [2m | [22m  [36m1.68 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.380 seconds] - 2026-04-09T21:17:08.445Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                   [2m | [22m[36m13.34 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mchunk-VZPT2QJX.js[39m  [2m | [22m[2mleave-balance-component[22m[2m | [22m[36m19.57 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.327 seconds] - 2026-04-09T21:17:13.445Z
+
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                   [2m | [22m[36m13.34 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mchunk-NQ3GUDFW.js[39m  [2m | [22m[2mleave-types-component[22m  [2m | [22m[36m25.46 kB[39m[2m | [22m
+[32mchunk-S6DZGVXG.js[39m  [2m | [22m[2mapprovals-component[22m    [2m | [22m[36m23.86 kB[39m[2m | [22m
+[32mchunk-V4T6VPPQ.js[39m  [2m | [22m[2mdashboard-component[22m    [2m | [22m[36m23.40 kB[39m[2m | [22m
+[32mchunk-M7C7J4ZR.js[39m  [2m | [22m[2mapply-leave-component[22m  [2m | [22m[36m22.41 kB[39m[2m | [22m
+[32mchunk-GMAJ6ED3.js[39m  [2m | [22m[2mleave-balance-component[22m[2m | [22m[36m19.57 kB[39m[2m | [22m
+[32mchunk-YTHG67HT.js[39m  [2m | [22m[2m-[22m                      [2m | [22m [36m5.97 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.381 seconds] - 2026-04-09T21:17:32.896Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                   [2m | [22m[36m13.34 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mchunk-4BQ7OSHW.js[39m  [2m | [22m[2mleave-types-component[22m  [2m | [22m[36m25.46 kB[39m[2m | [22m
+[32mchunk-4BYPR3RH.js[39m  [2m | [22m[2mapprovals-component[22m    [2m | [22m[36m23.86 kB[39m[2m | [22m
+[32mchunk-T7PUJBHL.js[39m  [2m | [22m[2mdashboard-component[22m    [2m | [22m[36m23.40 kB[39m[2m | [22m
+[32mchunk-WKSLCSVA.js[39m  [2m | [22m[2mapply-leave-component[22m  [2m | [22m[36m22.41 kB[39m[2m | [22m
+[32mchunk-G6Z5772S.js[39m  [2m | [22m[2mleave-balance-component[22m[2m | [22m[36m19.57 kB[39m[2m | [22m
+[32mchunk-JJSEGJ6W.js[39m  [2m | [22m[2m-[22m                      [2m | [22m [36m6.02 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.280 seconds] - 2026-04-09T21:27:25.478Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m13.47 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.248 seconds] - 2026-04-09T21:27:38.688Z
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                   [2m | [22m[36m13.47 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                  [2m | [22m[1mRaw size[22m
+[32mchunk-MIPVOBM5.js[39m  [2m | [22m[2mleave-types-component[22m  [2m | [22m[36m25.46 kB[39m[2m | [22m
+[32mchunk-FHVY7SND.js[39m  [2m | [22m[2mapprovals-component[22m    [2m | [22m[36m23.86 kB[39m[2m | [22m
+[32mchunk-OFCPBRRC.js[39m  [2m | [22m[2mdashboard-component[22m    [2m | [22m[36m23.40 kB[39m[2m | [22m
+[32mchunk-WHRDN4CG.js[39m  [2m | [22m[2mapply-leave-component[22m  [2m | [22m[36m22.41 kB[39m[2m | [22m
+[32mchunk-64XAXSDN.js[39m  [2m | [22m[2mleave-balance-component[22m[2m | [22m[36m19.57 kB[39m[2m | [22m
+[32mchunk-SZL3HADT.js[39m  [2m | [22m[2m-[22m                      [2m | [22m [36m6.05 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.263 seconds] - 2026-04-09T21:39:36.593Z
+
+Page reload sent to client(s).
+
+d:\waleed project\leave-management>

@@ -1,0 +1,113 @@
+<p-toast />
+
+<div class="approvals-container">
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <h3><i class="pi pi-check-circle"></i> Pending Approvals</h3>
+    <div class="bulk-actions" *ngIf="selected.length">
+      <span class="selected-count">{{ selected.length }} selected</span>
+      <p-button
+        label="Approve Selected"
+        icon="pi pi-check"
+        severity="success"
+        size="small"
+        (onClick)="bulkAction(true)"
+      />
+      <p-button
+        label="Reject Selected"
+        icon="pi pi-times"
+        severity="danger"
+        size="small"
+        (onClick)="openBulkReject()"
+      />
+    </div>
+  </div>
+
+  <!-- Table -->
+  <div class="table-card">
+    <p-table
+      [value]="requests"
+      [(selection)]="selected"
+      dataKey="id"
+      [loading]="loading"
+      [paginator]="true"
+      [rows]="10"
+      styleClass="p-datatable-sm p-datatable-striped"
+    >
+      <ng-template pTemplate="header">
+        <tr>
+          <th style="width: 3rem"><p-tableHeaderCheckbox /></th>
+          <th>Employee</th>
+          <th>Leave Type</th>
+          <th>Start Date</th>
+          <th>End Date</th>
+          <th>Reason</th>
+          <th>Actions</th>
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="body" let-req>
+        <tr>
+          <td><p-tableCheckbox [value]="req" /></td>
+          <td>{{ req.employeeName || 'Employee #' + req.employeeId }}</td>
+          <td>{{ req.leaveTypeName }}</td>
+          <td>{{ req.startDate | date: 'mediumDate' }}</td>
+          <td>{{ req.endDate | date: 'mediumDate' }}</td>
+          <td class="reason-cell">{{ req.reason }}</td>
+          <td>
+            <div class="action-btns">
+              <p-button
+                icon="pi pi-check"
+                severity="success"
+                size="small"
+                [rounded]="true"
+                [text]="true"
+                pTooltip="Approve"
+                (onClick)="approve(req)"
+              />
+              <p-button
+                icon="pi pi-times"
+                severity="danger"
+                size="small"
+                [rounded]="true"
+                [text]="true"
+                pTooltip="Reject"
+                (onClick)="openRejectDialog(req)"
+              />
+            </div>
+          </td>
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="emptymessage">
+        <tr>
+          <td colspan="7" class="empty-msg">No pending requests.</td>
+        </tr>
+      </ng-template>
+    </p-table>
+  </div>
+
+</div>
+
+<!-- Reject Dialog -->
+<p-dialog
+  header="Reject Leave Request"
+  [(visible)]="rejectDialogVisible"
+  [modal]="true"
+  [style]="{ width: '420px' }"
+>
+  <div class="dialog-body">
+    <label>Comment (optional)</label>
+    <textarea
+      pInputTextarea
+      [(ngModel)]="rejectComment"
+      rows="4"
+      placeholder="Enter rejection reason..."
+    ></textarea>
+  </div>
+  <ng-template pTemplate="footer">
+    <p-button label="Cancel" severity="secondary" (onClick)="rejectDialogVisible = false" />
+    <p-button label="Reject" severity="danger" icon="pi pi-times" (onClick)="confirmReject()" />
+  </ng-template>
+</p-dialog>

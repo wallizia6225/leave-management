@@ -1,0 +1,105 @@
+<p-toast />
+
+<div class="apply-container">
+  <div class="form-card">
+    <h3 class="form-title">
+      <i class="pi pi-plus-circle"></i> Apply for Leave
+    </h3>
+
+    <!-- Warnings -->
+    <div class="warning-banner" *ngIf="lowBalanceWarning">
+      <i class="pi pi-exclamation-triangle"></i>
+      Warning: Low leave balance for the selected type.
+    </div>
+    <div class="warning-banner conflict" *ngIf="conflictWarning">
+      <i class="pi pi-times-circle"></i>
+      Conflict detected: You have overlapping leave dates.
+    </div>
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()" class="leave-form">
+
+      <!-- Leave Type -->
+      <div class="field">
+        <label>Leave Type *</label>
+        <p-dropdown
+          formControlName="leaveTypeId"
+          [options]="leaveTypeOptions"
+          placeholder="Select Leave Type"
+          optionLabel="label"
+          optionValue="value"
+          (onChange)="checkBalance()"
+          [class.ng-invalid]="isInvalid('leaveTypeId')"
+        />
+        <small class="error-msg" *ngIf="isInvalid('leaveTypeId')">
+          Leave type is required.
+        </small>
+      </div>
+
+      <!-- Date Row -->
+      <div class="field-row">
+        <div class="field">
+          <label>Start Date *</label>
+          <p-calendar
+            formControlName="startDate"
+            dateFormat="yy-mm-dd"
+            placeholder="Start Date"
+            (onSelect)="onDateChange()"
+            [class.ng-invalid]="isInvalid('startDate')"
+          />
+          <small class="error-msg" *ngIf="isInvalid('startDate')">
+            Start date is required.
+          </small>
+        </div>
+        <div class="field">
+          <label>End Date *</label>
+          <p-calendar
+            formControlName="endDate"
+            dateFormat="yy-mm-dd"
+            placeholder="End Date"
+            (onSelect)="onDateChange()"
+            [class.ng-invalid]="isInvalid('endDate') || !!form.errors?.['endBeforeStart']"
+          />
+          <small class="error-msg" *ngIf="isInvalid('endDate')">
+            End date is required.
+          </small>
+          <small class="error-msg" *ngIf="form.errors?.['endBeforeStart']">
+            End date must be &ge; start date.
+          </small>
+        </div>
+      </div>
+
+      <!-- Reason -->
+      <div class="field">
+        <label>Reason *</label>
+        <textarea
+          pInputTextarea
+          formControlName="reason"
+          rows="4"
+          placeholder="Enter reason..."
+          [class.ng-invalid]="isInvalid('reason')"
+        ></textarea>
+        <small class="error-msg" *ngIf="isInvalid('reason')">
+          Reason is required.
+        </small>
+      </div>
+
+      <!-- Actions -->
+      <div class="form-actions">
+        <p-button
+          label="Clear Draft"
+          icon="pi pi-trash"
+          severity="secondary"
+          type="button"
+          (onClick)="clearDraft()"
+        />
+        <p-button
+          label="Submit"
+          icon="pi pi-send"
+          type="submit"
+          [loading]="submitting"
+        />
+      </div>
+
+    </form>
+  </div>
+</div>

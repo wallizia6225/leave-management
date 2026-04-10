@@ -1,0 +1,102 @@
+<p-toast />
+
+<div class="dashboard-container">
+
+  <!-- Balance Summary Cards -->
+  <div class="balance-cards">
+    <div class="balance-card" *ngFor="let b of balances">
+      <div class="balance-icon"><i class="pi pi-calendar"></i></div>
+      <div class="balance-info">
+        <span class="balance-type">{{ b.leaveTypeName }}</span>
+        <span class="balance-days">
+          {{ b.remainingDays }}
+          <small>/ {{ b.totalDays }} days</small>
+        </span>
+      </div>
+    </div>
+    <div class="balance-card" *ngIf="!balances.length">
+      <div class="balance-icon"><i class="pi pi-info-circle"></i></div>
+      <div class="balance-info">
+        <span class="balance-type">No balance data available</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Filters -->
+  <div class="filter-bar">
+    <p-dropdown
+      [options]="statusOptions"
+      [(ngModel)]="filters.status"
+      placeholder="All Statuses"
+      (onChange)="onFilterChange()"
+      [showClear]="true"
+      optionLabel="label"
+      optionValue="value"
+    />
+    <p-dropdown
+      [options]="leaveTypeOptions"
+      [(ngModel)]="filters.leaveTypeId"
+      placeholder="All Leave Types"
+      (onChange)="onFilterChange()"
+      [showClear]="true"
+      optionLabel="label"
+      optionValue="value"
+    />
+    <p-calendar
+      [(ngModel)]="filters.dateRange"
+      selectionMode="range"
+      placeholder="Date Range"
+      (onSelect)="onFilterChange()"
+      [showClear]="true"
+      dateFormat="yy-mm-dd"
+    />
+    <p-button
+      label="Export CSV"
+      icon="pi pi-download"
+      severity="secondary"
+      (onClick)="exportCSV()"
+    />
+  </div>
+
+  <!-- Table -->
+  <div class="table-card">
+    <p-table
+      [value]="requests"
+      [loading]="loading"
+      [paginator]="true"
+      [rows]="10"
+      [rowsPerPageOptions]="[5, 10, 25]"
+      sortMode="multiple"
+      styleClass="p-datatable-sm p-datatable-striped"
+    >
+      <ng-template pTemplate="header">
+        <tr>
+          <th pSortableColumn="leaveTypeName">Leave Type <p-sortIcon field="leaveTypeName" /></th>
+          <th pSortableColumn="startDate">Start Date <p-sortIcon field="startDate" /></th>
+          <th pSortableColumn="endDate">End Date <p-sortIcon field="endDate" /></th>
+          <th pSortableColumn="daysRequested">Days <p-sortIcon field="daysRequested" /></th>
+          <th pSortableColumn="status">Status <p-sortIcon field="status" /></th>
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="body" let-req>
+        <tr>
+          <td>{{ req.leaveTypeName }}</td>
+          <td>{{ req.startDate | date: 'mediumDate' }}</td>
+          <td>{{ req.endDate | date: 'mediumDate' }}</td>
+          <td>{{ req.daysRequested }}</td>
+          <td>
+            <p-tag [value]="req.status" [severity]="getSeverity(req.status)" />
+          </td>
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="emptymessage">
+        <tr>
+          <td colspan="5" class="empty-msg">No leave requests found.</td>
+        </tr>
+      </ng-template>
+    </p-table>
+  </div>
+
+</div>

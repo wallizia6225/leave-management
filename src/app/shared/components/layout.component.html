@@ -1,0 +1,38 @@
+<div class="layout-wrapper">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <i class="pi pi-calendar-times"></i>
+      <span>LeaveMS</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a routerLink="/dashboard" routerLinkActive="active">
+        <i class="pi pi-home"></i><span>Dashboard</span>
+      </a>
+      <a routerLink="/apply-leave" routerLinkActive="active">
+        <i class="pi pi-plus-circle"></i><span>Apply Leave</span>
+      </a>
+      <a routerLink="/approvals" routerLinkActive="active">
+        <i class="pi pi-check-circle"></i><span>Approvals</span>
+      </a>
+      <a routerLink="/leave-types" routerLinkActive="active">
+        <i class="pi pi-list"></i><span>Leave Types</span>
+      </a>
+      <a routerLink="/leave-balance" routerLinkActive="active">
+        <i class="pi pi-wallet"></i><span>Leave Balance</span>
+      </a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <h2 class="page-title">Leave Management System</h2>
+      <div class="topbar-right">
+        <i class="pi pi-bell"></i>
+        <span class="user-avatar"><i class="pi pi-user"></i> Employee</span>
+      </div>
+    </header>
+    <div class="content-area">
+      <router-outlet />
+    </div>
+  </main>
+</div>
